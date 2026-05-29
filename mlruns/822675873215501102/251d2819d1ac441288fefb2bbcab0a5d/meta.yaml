@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/251d2819d1ac441288fefb2bbcab0a5d/artifacts
+end_time: 1780047158123
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 251d2819d1ac441288fefb2bbcab0a5d
+run_name: Least Angle Regression
+run_uuid: 251d2819d1ac441288fefb2bbcab0a5d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047158086
+status: 3
+tags: []
+user_id: tanishpatgaonkar

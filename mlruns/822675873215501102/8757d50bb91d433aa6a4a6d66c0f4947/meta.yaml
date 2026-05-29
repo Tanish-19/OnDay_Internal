@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/8757d50bb91d433aa6a4a6d66c0f4947/artifacts
+end_time: 1780047157091
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 8757d50bb91d433aa6a4a6d66c0f4947
+run_name: Gradient Boosting Regressor
+run_uuid: 8757d50bb91d433aa6a4a6d66c0f4947
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047157048
+status: 3
+tags: []
+user_id: tanishpatgaonkar

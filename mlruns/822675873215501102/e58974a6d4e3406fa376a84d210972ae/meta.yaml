@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/e58974a6d4e3406fa376a84d210972ae/artifacts
+end_time: 1780047158012
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: e58974a6d4e3406fa376a84d210972ae
+run_name: Decision Tree Regressor
+run_uuid: e58974a6d4e3406fa376a84d210972ae
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047157972
+status: 3
+tags: []
+user_id: tanishpatgaonkar

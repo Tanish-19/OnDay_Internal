@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/b42482e9480c490490715aa55a65cb54/artifacts
+end_time: 1780047157233
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: b42482e9480c490490715aa55a65cb54
+run_name: Orthogonal Matching Pursuit
+run_uuid: b42482e9480c490490715aa55a65cb54
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047157194
+status: 3
+tags: []
+user_id: tanishpatgaonkar

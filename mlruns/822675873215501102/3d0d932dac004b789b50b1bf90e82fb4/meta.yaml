@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/3d0d932dac004b789b50b1bf90e82fb4/artifacts
+end_time: 1780047157353
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 3d0d932dac004b789b50b1bf90e82fb4
+run_name: Lasso Regression
+run_uuid: 3d0d932dac004b789b50b1bf90e82fb4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047157312
+status: 3
+tags: []
+user_id: tanishpatgaonkar

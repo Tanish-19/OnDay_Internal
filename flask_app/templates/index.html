@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Progression Predictor</title>
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 700px;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .input-group {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            font-weight: 600;
+            margin-bottom: 5px;
+            font-size: 13px;
+            color: #555;
+        }
+        input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+            background-color: #fcfcfc;
+        }
+        input:focus {
+            outline: none;
+            border-color: #3498db;
+            background-color: #fff;
+        }
+        .submit-btn {
+            grid-column: span 2;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+        .submit-btn:hover {
+            background-color: #2980b9;
+        }
+        .result {
+            text-align: center;
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #e8f8f5;
+            color: #117a65;
+            border-radius: 5px;
+            border: 1px solid #d1f2eb;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #7f8c8d;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Diabetes Progression Predictor</h2>
+        
+        <form action="/predict" method="POST">
+            <div class="form-grid">
+                
+                <div class="input-group">
+                    <label for="age">Age</label>
+                    <input type="number" step="any" name="age" required placeholder="e.g. 0.038">
+                </div>
+                
+                <div class="input-group">
+                    <label for="sex">Sex</label>
+                    <input type="number" step="any" name="sex" required placeholder="e.g. 0.050">
+                </div>
+                
+                <div class="input-group">
+                    <label for="bmi">BMI</label>
+                    <input type="number" step="any" name="bmi" required placeholder="e.g. 0.061">
+                </div>
+                
+                <div class="input-group">
+                    <label for="bp">Blood Pressure (bp)</label>
+                    <input type="number" step="any" name="bp" required placeholder="e.g. 0.021">
+                </div>
+                
+                <div class="input-group">
+                    <label for="s1">Total Serum Cholesterol (s1)</label>
+                    <input type="number" step="any" name="s1" required placeholder="e.g. -0.044">
+                </div>
+                
+                <div class="input-group">
+                    <label for="s2">Low-Density Lipoproteins (s2)</label>
+                    <input type="number" step="any" name="s2" required placeholder="e.g. -0.034">
+                </div>
+                
+                <div class="input-group">
+                    <label for="s3">High-Density Lipoproteins (s3)</label>
+                    <input type="number" step="any" name="s3" required placeholder="e.g. -0.043">
+                </div>
+                
+                <div class="input-group">
+                    <label for="s4">Total Cholesterol / HDL (s4)</label>
+                    <input type="number" step="any" name="s4" required placeholder="e.g. -0.002">
+                </div>
+                
+                <div class="input-group">
+                    <label for="s5">Log of Serum Triglycerides (s5)</label>
+                    <input type="number" step="any" name="s5" required placeholder="e.g. 0.019">
+                </div>
+                
+                <div class="input-group">
+                    <label for="s6">Blood Sugar Level (s6)</label>
+                    <input type="number" step="any" name="s6" required placeholder="e.g. -0.017">
+                </div>
+                
+                <button type="submit" class="submit-btn">Predict Progression</button>
+            </div>
+        </form>
+
+        {% if prediction_text %}
+        <div class="result">
+            <h3>{{ prediction_text }}</h3>
+        </div>
+        {% endif %}
+    </div>
+    
+    <div class="footer">
+        Developed by Tanish Patgaonkar | ACADS ML Pipeline Architecture
+    </div>
+
+</body>
+</html>

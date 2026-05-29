@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/15f130522f2a44fa8248725abe1563bb/artifacts
+end_time: 1780047157891
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 15f130522f2a44fa8248725abe1563bb
+run_name: Dummy Regressor
+run_uuid: 15f130522f2a44fa8248725abe1563bb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047157840
+status: 3
+tags: []
+user_id: tanishpatgaonkar

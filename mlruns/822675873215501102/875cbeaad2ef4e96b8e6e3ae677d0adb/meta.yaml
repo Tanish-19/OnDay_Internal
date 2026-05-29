@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/875cbeaad2ef4e96b8e6e3ae677d0adb/artifacts
+end_time: 1780047157725
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 875cbeaad2ef4e96b8e6e3ae677d0adb
+run_name: Elastic Net
+run_uuid: 875cbeaad2ef4e96b8e6e3ae677d0adb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047157664
+status: 3
+tags: []
+user_id: tanishpatgaonkar

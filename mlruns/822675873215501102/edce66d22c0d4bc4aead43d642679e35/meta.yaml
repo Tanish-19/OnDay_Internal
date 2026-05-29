@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/edce66d22c0d4bc4aead43d642679e35/artifacts
+end_time: 1780047156093
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: edce66d22c0d4bc4aead43d642679e35
+run_name: Linear Regression
+run_uuid: edce66d22c0d4bc4aead43d642679e35
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047156057
+status: 3
+tags: []
+user_id: tanishpatgaonkar

@@ -1,0 +1,8 @@
+channels:
+- conda-forge
+dependencies:
+- pip<=26.1.1
+- pip:
+  - mlflow==2.7.1
+  - pycaret==3.3.2
+name: diabetes_regression_project-env

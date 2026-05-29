@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/471ed7b0f4254ace8238668526ca33f7/artifacts
+end_time: 1780047156429
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 471ed7b0f4254ace8238668526ca33f7
+run_name: Extra Trees Regressor
+run_uuid: 471ed7b0f4254ace8238668526ca33f7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047156388
+status: 3
+tags: []
+user_id: tanishpatgaonkar

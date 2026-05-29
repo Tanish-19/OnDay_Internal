@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/947c6fe5580d4d2fb9fc256265f9c4f7/artifacts
+end_time: 1780047159393
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 947c6fe5580d4d2fb9fc256265f9c4f7
+run_name: Session Initialized 6f39
+run_uuid: 947c6fe5580d4d2fb9fc256265f9c4f7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047143204
+status: 3
+tags: []
+user_id: tanishpatgaonkar

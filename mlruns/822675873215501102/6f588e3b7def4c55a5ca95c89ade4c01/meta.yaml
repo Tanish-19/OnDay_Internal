@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/tanishpatgaonkar/Documents/SEM%206/AWDL%20Lab/OnDay_Internal/mlruns/822675873215501102/6f588e3b7def4c55a5ca95c89ade4c01/artifacts
+end_time: 1780047156872
+entry_point_name: ''
+experiment_id: '822675873215501102'
+lifecycle_stage: active
+run_id: 6f588e3b7def4c55a5ca95c89ade4c01
+run_name: Ridge Regression
+run_uuid: 6f588e3b7def4c55a5ca95c89ade4c01
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780047156835
+status: 3
+tags: []
+user_id: tanishpatgaonkar
