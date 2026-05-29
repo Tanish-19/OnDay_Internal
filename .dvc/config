@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = /Users/tanishpatgaonkar/dvc_fake_cloud
